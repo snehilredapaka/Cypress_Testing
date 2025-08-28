@@ -33,7 +33,7 @@ describe('Home Page Testing', () => {
     TestCasesPage.verifyTestCasesPage();
   });
 
-  it.only('Products Navigation Verification', () => {
+  it('Products Navigation Verification', () => {
     HomePage.verifyAndClick(HomePage.productsHeaderLink,'Products')
     ProductsPage.verifyProductsDisplayed();
     ProductsPage.openProduct(3);
@@ -48,7 +48,7 @@ describe('Home Page Testing', () => {
     });
   });
 
-  it.only('Search Product', () => {
+  it('Search Product', () => {
     HomePage.verifyAndClick(HomePage.productsHeaderLink,'Products')
     ProductsPage.searchProduct('Jeans');
     ProductsPage.verifySearchResults('Jeans');
