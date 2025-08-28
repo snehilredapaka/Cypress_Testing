@@ -1,0 +1,148 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 3,
+    "pending": 0,
+    "failures": 0,
+    "testsRegistered": 3,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2025-08-28T04:42:08.079Z",
+    "end": "2025-08-28T04:42:33.349Z",
+    "duration": 25270
+  },
+  "results": [
+    {
+      "uuid": "01265e8d-0319-41cc-8594-9dcfba332526",
+      "title": "",
+      "fullFile": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+      "file": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+          "title": "Automation Exercise Login Test",
+          "fullFile": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+          "file": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login with valid credentials ",
+              "fullTitle": "Automation Exercise Login Test Login with valid credentials ",
+              "timedOut": null,
+              "duration": 12052,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.validUser.email);\n_automationExerciseLogin.default.enterPassword(loginData.validUser.password);\n_automationExerciseLogin.default.clickLogin();\n_Login_page.default.verifyLogin(` Logged in as ${loginData.validUser.username}`);\n_HomePage.default.verifyAndClick(_HomePage.default.productsHeaderLink, 'Products');\ncy.url().should('include', '/products');",
+              "err": {},
+              "uuid": "4472c99f-a81b-456e-94ae-60e3320b4fcb",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login with invalid username",
+              "fullTitle": "Automation Exercise Login Test Login with invalid username",
+              "timedOut": null,
+              "duration": 5091,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.invalidUser.email);\n_automationExerciseLogin.default.enterPassword(loginData.invalidUser.password);\n_automationExerciseLogin.default.clickLogin();\n_automationExerciseLogin.default.getErrorMessage().should('have.text', loginData.errorMessage);",
+              "err": {},
+              "uuid": "9f341b3e-7dd7-49aa-8dae-71ef44bf9b02",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login with invalid password",
+              "fullTitle": "Automation Exercise Login Test Login with invalid password",
+              "timedOut": null,
+              "duration": 4556,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.invalidPassword.email);\n_automationExerciseLogin.default.enterPassword(loginData.invalidPassword.password);\n_automationExerciseLogin.default.clickLogin();\n_automationExerciseLogin.default.getErrorMessage().should('have.text', loginData.errorMessage);",
+              "err": {},
+              "uuid": "4fcc8cd8-0e43-42b1-b213-a4c1282f9805",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4472c99f-a81b-456e-94ae-60e3320b4fcb",
+            "9f341b3e-7dd7-49aa-8dae-71ef44bf9b02",
+            "4fcc8cd8-0e43-42b1-b213-a4c1282f9805"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 21699,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "saveJson": true,
+        "reportFilename": "mochawesome",
+        "reportPageTitle": "Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

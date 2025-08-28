@@ -1,0 +1,16 @@
+{
+  "validUser": {
+    "email": "snehil@gmail.com",
+    "password": "Snehil123",
+    "username": "snehilRedapaka"
+  },
+  "invalidUser": {
+    "email": "demo@gmail.com",
+    "password": "Snehil123"
+  },
+  "invalidPassword": {
+    "email": "snehil@gmail.com",
+    "password": "admin"
+  },
+  "errorMessage": "Your email or password is incorrect!"
+}

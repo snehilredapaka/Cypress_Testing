@@ -1,0 +1,225 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 5,
+    "passes": 5,
+    "pending": 0,
+    "failures": 0,
+    "testsRegistered": 5,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2025-08-28T04:41:20.110Z",
+    "end": "2025-08-28T04:42:33.349Z",
+    "duration": 73239
+  },
+  "results": [
+    {
+      "uuid": "01265e8d-0319-41cc-8594-9dcfba332526",
+      "title": "",
+      "fullFile": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+      "file": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+          "title": "Automation Exercise Login Test",
+          "fullFile": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+          "file": "cypress\\e2e\\automation_exercise_website\\login-test.cy.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login with valid credentials ",
+              "fullTitle": "Automation Exercise Login Test Login with valid credentials ",
+              "timedOut": null,
+              "duration": 12052,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.validUser.email);\n_automationExerciseLogin.default.enterPassword(loginData.validUser.password);\n_automationExerciseLogin.default.clickLogin();\n_Login_page.default.verifyLogin(` Logged in as ${loginData.validUser.username}`);\n_HomePage.default.verifyAndClick(_HomePage.default.productsHeaderLink, 'Products');\ncy.url().should('include', '/products');",
+              "err": {},
+              "uuid": "4472c99f-a81b-456e-94ae-60e3320b4fcb",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login with invalid username",
+              "fullTitle": "Automation Exercise Login Test Login with invalid username",
+              "timedOut": null,
+              "duration": 5091,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.invalidUser.email);\n_automationExerciseLogin.default.enterPassword(loginData.invalidUser.password);\n_automationExerciseLogin.default.clickLogin();\n_automationExerciseLogin.default.getErrorMessage().should('have.text', loginData.errorMessage);",
+              "err": {},
+              "uuid": "9f341b3e-7dd7-49aa-8dae-71ef44bf9b02",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login with invalid password",
+              "fullTitle": "Automation Exercise Login Test Login with invalid password",
+              "timedOut": null,
+              "duration": 4556,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_automationExerciseLogin.default.enterEmail(loginData.invalidPassword.email);\n_automationExerciseLogin.default.enterPassword(loginData.invalidPassword.password);\n_automationExerciseLogin.default.clickLogin();\n_automationExerciseLogin.default.getErrorMessage().should('have.text', loginData.errorMessage);",
+              "err": {},
+              "uuid": "4fcc8cd8-0e43-42b1-b213-a4c1282f9805",
+              "parentUUID": "c10fdc32-9e0e-48f2-a9e3-4f60af8091ed",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4472c99f-a81b-456e-94ae-60e3320b4fcb",
+            "9f341b3e-7dd7-49aa-8dae-71ef44bf9b02",
+            "4fcc8cd8-0e43-42b1-b213-a4c1282f9805"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 21699,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "9ac9d99c-81da-4d87-baff-c002dafffcd0",
+      "title": "",
+      "fullFile": "cypress\\e2e\\automation_exercise_website\\Product-Filter.cy.js",
+      "file": "cypress\\e2e\\automation_exercise_website\\Product-Filter.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "34c10a87-df13-407e-b4eb-a8246ee015e2",
+          "title": "Filtering Products",
+          "fullFile": "cypress\\e2e\\automation_exercise_website\\Product-Filter.cy.js",
+          "file": "cypress\\e2e\\automation_exercise_website\\Product-Filter.cy.js",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "View and Verify Category Products",
+              "fullTitle": "Filtering Products View and Verify Category Products",
+              "timedOut": null,
+              "duration": 6994,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_CategoryPage.default.verifyCategoriesVisible();\n_CategoryPage.default.clickCategory('Women', 'Dress');\n_CategoryPage.default.verifyCategoryPage('Women - Dress Products');\n_CategoryPage.default.clickCategory('Men', 'Tshirts');\n_CategoryPage.default.verifyCategoryPage('Men - Tshirts Products');",
+              "err": {},
+              "uuid": "4eae0ec9-5067-4e22-a70b-7832468370c0",
+              "parentUUID": "34c10a87-df13-407e-b4eb-a8246ee015e2",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should display products when selecting different brands",
+              "fullTitle": "Filtering Products should display products when selecting different brands",
+              "timedOut": null,
+              "duration": 7838,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_HomePage.default.verifyAndClick(_HomePage.default.productsHeaderLink, 'Products');\n_BrandPage.default.verifyBrandsVisible();\n_BrandPage.default.clickBrand('Polo');\n_BrandPage.default.verifyBrandPage('Brand - Polo Products');\n_BrandPage.default.clickBrand('Madame');\n_BrandPage.default.verifyBrandPage('Brand - Madame Products');",
+              "err": {},
+              "uuid": "5697f5a6-7fb3-46b0-9aaf-e490d7d0b359",
+              "parentUUID": "34c10a87-df13-407e-b4eb-a8246ee015e2",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "4eae0ec9-5067-4e22-a70b-7832468370c0",
+            "5697f5a6-7fb3-46b0-9aaf-e490d7d0b359"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 14832,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress\\reports\\.jsons",
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "saveJson": true,
+        "reportFilename": "mochawesome",
+        "reportPageTitle": "Test Report",
+        "embeddedScreenshots": true,
+        "inlineAssets": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}
